@@ -1,0 +1,10 @@
+.Couter {
+  transition: all 0.3s;
+}
+
+.Couter:hover {
+  transform: scale(1.05);
+  /* Scales the card to 105% */
+  transition: transform 0.3s ease;
+  /* Smooth transition */
+}

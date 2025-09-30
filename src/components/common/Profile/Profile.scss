@@ -1,0 +1,66 @@
+.profileC{
+
+h2 {
+  font-weight: bolder;
+  color: #898dbf;
+}
+
+form {
+ 
+
+  * {
+    font-weight: bold;
+  }
+
+  label {
+    font-size: 18px;
+    color: #8f9096;
+  }
+
+  .form-control,
+  .form-control:focus {
+    border-color: transparent;
+    border-bottom-color: #bebcc1;
+    box-shadow: none;
+  }
+
+  .btn {
+    border-radius: 0px;
+    border-color: transparent;
+  }
+}
+
+.btn {
+  &.btn-default {
+    background: #ebebeb;
+    color: #8f9096;
+  }
+
+  &.btn-primary {
+    background: #6c63ff;
+    color: white;
+  }
+}
+
+
+
+
+
+@media screen and (max-width: 768px) {
+  .content {
+    padding-left: 50px;
+    width: 100%;
+    padding-top: 200px;
+    padding-bottom: 50px;
+  }
+
+  form {
+    width: 100%;
+    margin: auto;
+  }
+}
+
+}
+
+  
+  

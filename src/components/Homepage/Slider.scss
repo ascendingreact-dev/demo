@@ -1,0 +1,29 @@
+.bg-violet {
+    background-color: #61b9e2; // Example violet color
+  }
+  
+  .text-dark-violet {
+    color: #4b0082; // Example text color
+  }
+  
+  .btn-dark-violet {
+    background-color: #4b0082;
+    border: none;
+    &:hover {
+      background-color: #5c0fb4; // Slightly lighter on hover
+    }
+  }
+  
+  .fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeInAnimation 1s forwards;
+  }
+  
+  @keyframes fadeInAnimation {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
